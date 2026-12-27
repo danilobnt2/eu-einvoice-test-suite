@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>01234567890</IdCodice></IdTrasmittente>
+      <ProgressivoInvio>00042</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>M5UXCR1</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>08451290963</IdCodice></IdFiscaleIVA>
+        <CodiceFiscale>08451290963</CodiceFiscale>
+        <Anagrafica><Denominazione>Studio Tecnico Rossi S.r.l.</Denominazione></Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Tortona 31</Indirizzo>
+        <CAP>20144</CAP>
+        <Comune>Milano</Comune>
+        <Provincia>MI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>10928374651</IdCodice></IdFiscaleIVA>
+        <Anagrafica><Denominazione>Officina Digitale Bianchi S.p.A.</Denominazione></Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Corso Vittorio Emanuele 18</Indirizzo>
+        <CAP>10123</CAP>
+        <Comune>Torino</Comune>
+        <Provincia>TO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-12-15</Data>
+        <Numero>FT-2026/086</Numero>
+        <ImportoTotaleDocumento>2928.00</ImportoTotaleDocumento>
+        <Causale>Consulenza architettura cloud e audit sicurezza Q4 2026</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Audit infrastruttura cloud &amp; compliance NIS2</Descrizione>
+        <Quantita>20.00</Quantita>
+        <UnitaMisura>ORE</UnitaMisura>
+        <PrezzoUnitario>95.00</PrezzoUnitario>
+        <PrezzoTotale>1900.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Report tecnico di remediation e formazione team</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>500.00</PrezzoUnitario>
+        <PrezzoTotale>500.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>2400.00</ImponibileImporto>
+        <Imposta>528.00</Imposta>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP01</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2027-01-15</DataScadenzaPagamento>
+        <ImportoPagamento>1000.00</ImportoPagamento>
+        <IstitutoFinanziario>Intesa Sanpaolo</IstitutoFinanziario>
+        <IBAN>IT60X0542811101000000123456</IBAN>
+      </DettaglioPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2027-02-15</DataScadenzaPagamento>
+        <ImportoPagamento>1928.00</ImportoPagamento>
+        <IstitutoFinanziario>Intesa Sanpaolo</IstitutoFinanziario>
+        <IBAN>IT60X0542811101000000123456</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

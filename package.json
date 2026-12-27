@@ -1,0 +1,33 @@
+{
+  "name": "eu-einvoice-test-suite",
+  "version": "1.0.0",
+  "description": "Synthetic European e-invoice test fixtures and zero-dependency validator for FatturaPA (.xml/.xml.p7m), XRechnung 3.0, ZUGFeRD 2.x, Factur-X, and Peppol BIS 3.0.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://folioxml.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danilobnt2/eu-einvoice-test-suite.git"
+  },
+  "keywords": [
+    "einvoice",
+    "fatturapa",
+    "p7m",
+    "xrechnung",
+    "zugferd",
+    "factur-x",
+    "peppol",
+    "en16931",
+    "ubl",
+    "cii",
+    "e-rechnung",
+    "sepa"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate-fixtures.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
