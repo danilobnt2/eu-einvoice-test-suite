@@ -5,7 +5,7 @@
 
 A clean, MIT-licensed, **100% synthetic** test fixture suite and zero-dependency Node.js validator covering all five major European electronic invoicing standards — including the binary, encoding, and accounting edge cases that break real-world parsers.
 
-> **Need to inspect, validate, or batch-export these fixtures to Excel (`.xlsx`), DATEV, Prima Nota, or French CSV without uploading files to a server?**  
+> **Need to inspect, validate, batch-export these fixtures to Excel (`.xlsx`), DATEV, Prima Nota, French CSV, or generate local XRechnung 3.0 XML & ZUGFeRD 2.2 / Factur-X 1.0 Hybrid PDFs without uploading files to a server?**  
 > Try **[FolioXML](https://folioxml.com)** (100% browser-local web workbench — zero uploads) or install the **[FolioXML Chrome Extension](https://chromewebstore.google.com/detail/fdhfofpiphjjbjiefdjmihabollppiac)**.
 
 ---
@@ -15,9 +15,9 @@ A clean, MIT-licensed, **100% synthetic** test fixture suite and zero-dependency
 | Standard | Primary Markets | Syntax / Container | Accounting / ERP Focus | Format Guide |
 | :--- | :--- | :--- | :--- | :--- |
 | **FatturaPA 1.2** (`FPR12` / `FPA12`) | Italy | `.xml`, signed `.xml.p7m` (DER / BER / Base64), *Cassetto Fiscale* `.zip` | Prima Nota CSV, multi-installment payments, `DatiCassaPrevidenziale`, SDI codes | [FatturaPA `.p7m` → Excel](https://folioxml.com/fatturapa-p7m-excel/) · [SDI Error Codes](https://folioxml.com/codici-errore-sdi-fatturapa/) · [Cassetto Fiscale ZIP](https://folioxml.com/fatturapa-zip-cassetto-fiscale/) |
-| **XRechnung 3.0** | Germany (`DE`), Austria | UBL 2.1 (`Invoice` / `CreditNote`) & UN/CEFACT CII | Leitweg-ID (`BT-10`), KoSIT `BR-DE-2` / `BR-E-10`, DATEV multi-VAT CSV | [XRechnung & DATEV](https://folioxml.com/xrechnung-zugferd-datev/) · [E-Rechnung 2027 & Leitweg-ID](https://folioxml.com/e-rechnung-2027-leitweg-id/) · [SEPA GiroCode QR](https://folioxml.com/sepa-epc-girocode-qr-rechnung/) |
-| **ZUGFeRD 2.x** | Germany, DACH | Hybrid PDF/A-3 with embedded UN/CEFACT CII XML (`FlateDecode`) | Embedded XML extraction, DATEV CSV, A4 PDF view | [Extract ZUGFeRD XML from PDF](https://folioxml.com/zugferd-xml-extrahieren/) |
-| **Factur-X 1.0** (`EN 16931`) | France (`FR`), Belgium | Hybrid PDF/A-3 with embedded UN/CEFACT CII XML (`factur-x.xml`) | French accounting CSV (`Facture` / `Avoir`), TVA breakdown | [Factur-X → Excel & CSV](https://folioxml.com/factur-x-excel/) |
+| **XRechnung 3.0** | Germany (`DE`), Austria | UBL 2.1 (`Invoice` / `CreditNote`) & UN/CEFACT CII | Leitweg-ID (`BT-10`), KoSIT `BR-DE-2` / `BR-E-10`, DATEV multi-VAT CSV | [XRechnung & DATEV](https://folioxml.com/xrechnung-zugferd-datev/) · [XRechnung 3.0 Generator](https://folioxml.com/xrechnung-erstellen-generator/) · [E-Rechnung 2027 & Leitweg-ID](https://folioxml.com/e-rechnung-2027-leitweg-id/) · [SEPA GiroCode QR](https://folioxml.com/sepa-epc-girocode-qr-rechnung/) |
+| **ZUGFeRD 2.x** | Germany, DACH | Hybrid PDF/A-3 with embedded UN/CEFACT CII XML (`FlateDecode`) | Embedded XML extraction, Hybrid PDF creation, DATEV CSV, A4 PDF view | [Create ZUGFeRD 2.2 Hybrid PDF](https://folioxml.com/zugferd-rechnung-erstellen/) · [Extract ZUGFeRD XML from PDF](https://folioxml.com/zugferd-xml-extrahieren/) |
+| **Factur-X 1.0** (`EN 16931`) | France (`FR`), Belgium | Hybrid PDF/A-3 with embedded UN/CEFACT CII XML (`factur-x.xml`) | French accounting CSV (`Facture` / `Avoir`), Hybrid PDF creation, TVA breakdown | [Factur-X → Excel & CSV](https://folioxml.com/factur-x-excel/) · [Create Factur-X PDF](https://folioxml.com/creer-facture-factur-x-pdf/) · [Extract Factur-X XML](https://folioxml.com/factur-x-xml-extraire-pdf/) |
 | **Peppol BIS Billing 3.0** | EU, Belgium, Netherlands, Nordics | UBL 2.1 (`Invoice` `380` / `CreditNote` `381`) | Cross-border B2B VAT, EndpointID schemes (`0208`, `0106`) | [Peppol UBL → Excel](https://folioxml.com/peppol-ubl-excel/) |
 
 ---
